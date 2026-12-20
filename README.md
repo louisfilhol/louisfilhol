@@ -17,7 +17,7 @@ A multiplayer game and engine written in modern C++, featuring an entity-compone
 
 ### [RayTracer](https://github.com/louisfilhol/raytracer)
 
-A C++20 ray tracer with configurable scenes, multiple primitives and materials, lighting, reflections, refractions, and SFML-based rendering.
+A C++20 ray tracer built in a team of three, with configurable scenes, five primitives, ambient and directional lighting with shadows, and SFML rendering with PPM export.
 
 ## Current focus
 
